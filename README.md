@@ -2,17 +2,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FB7299,100:00AEEC&height=200&section=header&text=%E5%8F%B7%E6%B5%B7%E6%8D%9E%E7%8F%8D&fontSize=48&fontColor=ffffff&animation=twinkling&desc=%E5%9C%A8%E5%8F%B7%E6%B5%B7%E4%B9%8B%E4%B8%AD%EF%BC%8C%E6%8D%9E%E5%8F%96%E5%B1%9E%E4%BA%8E%E4%BD%A0%E7%9A%84%E7%8F%8D%E5%AE%9D&descSize=16&descAlignY=74" width="100%"/>
 
-# **bili-treasure-hunter**
+# **bilihunter**
 
 **B 站 UID 寻号 · 判定 · 筛选 —— 桌面版 + 安卓版，全引擎本机运行**
 
-[![构建双端安装包](https://img.shields.io/github/actions/workflow/status/uuapi/bili-treasure-hunter/build.yml?style=for-the-badge&label=%E6%9E%84%E5%BB%BA%E5%8F%8C%E7%AB%AF%E5%AE%89%E8%A3%85%E5%8C%85)](https://github.com/uuapi/bili-treasure-hunter/actions/workflows/build.yml)
+[![构建双端安装包](https://img.shields.io/github/actions/workflow/status/uuapi/bilihunter/build.yml?style=for-the-badge&label=%E6%9E%84%E5%BB%BA%E5%8F%8C%E7%AB%AF%E5%AE%89%E8%A3%85%E5%8C%85)](https://github.com/uuapi/bilihunter/actions/workflows/build.yml)
 ![Platform](https://img.shields.io/badge/平台-Windows%20%7C%20Android-00AEEC?style=for-the-badge)
 ![Download](https://img.shields.io/badge/下载-Releases-FB7299?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge)
 ![Tests](https://img.shields.io/badge/测试-82%20passing-17994f?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-FB7299?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/uuapi/bili-treasure-hunter?style=for-the-badge&color=yellow)
+![Stars](https://img.shields.io/github/stars/uuapi/bilihunter?style=for-the-badge&color=yellow)
 
 **双端安装包 · 五级判定体系 · 7 类靓号规则 · 82 项自动化测试 · 全引擎本机运行 · 零费用**
 
@@ -152,7 +152,7 @@ cd android && bash build_apk.sh
 ## 🗂 项目结构
 
 ```
-bili-treasure-hunter/
+bilihunter/
 ├── bili_hunter_gui.py        # PC 玻璃风界面（PySide6）
 ├── bili_hunter_pro.py        # PC 判定引擎 + CLI
 ├── tests/test_hunter.py      # Python 引擎测试
@@ -195,11 +195,11 @@ bili-treasure-hunter/
 
 如果这个项目对你有帮助，点一个 Star 就是免费开源项目最大的鼓励 ⭐
 
-<a href="https://star-history.com/#uuapi/bili-treasure-hunter&Date">
+<a href="https://star-history.com/#uuapi/bilihunter&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=uuapi/bili-treasure-hunter&type=Date&theme=dark"/>
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=uuapi/bili-treasure-hunter&type=Date"/>
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=uuapi/bili-treasure-hunter&type=Date"/>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=uuapi/bilihunter&type=Date&theme=dark"/>
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=uuapi/bilihunter&type=Date"/>
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=uuapi/bilihunter&type=Date"/>
  </picture>
 </a>
 
