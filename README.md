@@ -189,7 +189,7 @@ bilihunter/
 ## 📜 许可证
 
 [MIT](LICENSE) © 号海捞珍 contributors
-（`2233/` 素材除外，见上方版权说明）
+（`2233/` 素材除外，见 [NOTICE.md](NOTICE.md) 与上方版权说明）
 
 ## ⭐ 支持一下
 
